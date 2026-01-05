@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expertos en Aires Acondicionados | Mantenimiento y Afinación</title>
+    <meta name="description" content="Servicio profesional de mantenimiento, limpieza y afinación de aires acondicionados. Técnicos certificados y garantía de servicio.">
+    
+    <style>
+        /* --- RESET & BASICS --- */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+
+        a { text-decoration: none; color: inherit; }
+        ul { list-style: none; }
+
+        /* --- VARIABLES --- */
+        :root {
+            --primary-color: #0056b3; /* Azul Profesional */
+            --secondary-color: #00a8e8; /* Azul Claro Aire */
+            --accent-color: #ff6b00; /* Naranja para CTA (Contraste) */
+            --white: #ffffff;
+            --dark: #1a1a1a;
+            --gray: #f4f4f4;
+        }
+
+        /* --- HEADER --- */
+        header {
+            background: var(--white);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .nav-wrapper {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 70px;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-color);
+        }
+
+        .phone-cta {
+            font-weight: 600;
+            color: var(--dark);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            background: linear-gradient(135deg, rgba(0,86,179,0.9), rgba(0,168,232,0.8)), url('https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 90vh; /* Ocupa casi toda la pantalla inicial */
+            display: flex;
+            align-items: center;
+            text-align: center;
+            color: var(--white);
+            margin-top: 70px;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+        }
+
+        p.subheadline {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+
+        /* --- BUTTON STYLES (El botón llamativo) --- */
+        .cta-button {
+            display: inline-block;
+            background-color: var(--accent-color);
+            color: var(--white);
+            padding: 18px 40px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(255, 107, 0, 0.4);
+            border: 2px solid transparent;
+            cursor: pointer;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(255, 107, 0, 0.6);
+            background-color: #e65c00;
+        }
+
+        /* --- SERVICES SECTION --- */
+        .services {
+            padding: 80px 0;
+            background-color: var(--white);
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+            color: var(--primary-color);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background: var(--gray);
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            transition: transform 0.3s;
+            border: 1px solid #eee;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+        }
+
+        .icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        /* --- TRUST / GOOGLE COMPLIANCE SECTION --- */
+        .trust-badges {
+            padding: 40px 0;
+            background: #f0f8ff;
+            text-align: center;
+        }
+        
+        .trust-items {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .trust-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 600;
+            color: var(--primary-color);
+        }
+
+        /* --- FOOTER (CRUCIAL FOR ADS) --- */
+        footer {
+            background-color: var(--dark);
+            color: #aaa;
+            padding: 40px 0;
+            font-size: 0.9rem;
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .footer-links a {
+            margin-right: 15px;
+            text-decoration: underline;
+        }
+        
+        .disclaimer {
+            margin-top: 20px;
+            font-size: 0.8rem;
+            border-top: 1px solid #444;
+            padding-top: 20px;
+        }
+
+        /* --- RESPONSIVE --- */
+        @media (max-width: 768px) {
+            h1 { font-size: 2rem; }
+            .hero { height: auto; padding: 100px 0 60px 0; }
+            .nav-wrapper { flex-direction: column; height: auto; padding: 15px 0; }
+            .logo { margin-bottom: 10px; }
+            .footer-content { flex-direction: column; text-align: center; }
+            .footer-links { justify-content: center; display: flex; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container nav-wrapper">
+            <div class="logo">AireFresco Expertos</div>
+            <div class="phone-cta">
+                <span>📞 Llámanos: (123) 456-7890</span>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero-content">
+            <h1>Mantenimiento y Afinación de Aires Acondicionados</h1>
+            <p class="subheadline">Recupera la eficiencia de tu equipo, elimina malos olores y reduce tu consumo eléctrico hoy mismo.</p>
+            
+            <a href="#contacto" id="adsButton" class="cta-button">
+                Agendar Revisión Ahora
+            </a>
+            
+            <p style="margin-top: 15px; font-size: 0.9rem; opacity: 0.8;">⏱️ Técnicos disponibles en tu zona</p>
+        </div>
+    </section>
+
+    <section class="trust-badges">
+        <div class="container trust-items">
+            <div class="trust-item">✅ Garantía de Servicio</div>
+            <div class="trust-item">✅ Técnicos Certificados</div>
+            <div class="trust-item">✅ Precios Transparentes</div>
+        </div>
+    </section>
+
+    <section class="services" id="servicios">
+        <div class="container">
+            <h2 class="section-title">Nuestros Servicios Especializados</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <span class="icon">❄️</span>
+                    <h3>Afinación Completa</h3>
+                    <p>Calibración de gas refrigerante, revisión de amperaje y ajuste de componentes para máxima eficiencia.</p>
+                </div>
+                <div class="service-card">
+                    <span class="icon">🧼</span>
+                    <h3>Limpieza Profunda</h3>
+                    <p>Desinfección de evaporador y condensador con productos biodegradables. Elimina hongos y bacterias.</p>
+                </div>
+                <div class="service-card">
+                    <span class="icon">🔧</span>
+                    <h3>Mantenimiento Preventivo</h3>
+                    <p>Evita fallas costosas en el futuro. Revisión de tuberías, desagües y sistema eléctrico.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contacto">
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <h4>AireFresco Expertos S.A.S</h4>
+                    <p>Calle 123 #45-67, Ciudad, País</p>
+                    <p>info@tuempresa.com</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#">Política de Privacidad</a>
+                    <a href="#">Términos y Condiciones</a>
+                </div>
+            </div>
+            <div class="disclaimer">
+                <p>Este sitio no está afiliado a Facebook ni a Google Inc. Además, este sitio NO está respaldado por Facebook ni Google de ninguna manera.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            // 1. Obtenemos el botón
+            const button = document.getElementById('adsButton');
+            
+            // 2. Función para obtener parámetros de la URL
+            function getURLParameter(name) {
+                return decodeURIComponent((new RegExp('[?|&]' + name + '=' + '([^&;]+?)(&|#|;|$)').exec(location.search) || [null, ''])[1].replace(/\+/g, '%20')) || null;
+            }
+
+            // 3. Verificamos si existe el parámetro 'gclid' (Google Click ID)
+            // Google Ads agrega esto automáticamente a tus URLs si tienes el etiquetado automático activado.
+            const gclid = getURLParameter('gclid');
+            const utmSource = getURLParameter('utm_source');
+
+            // 4. Lógica de redirección
+            if (gclid || (utmSource && utmSource.includes('google'))) {
+                console.log("Tráfico de anuncio detectado.");
+                
+                // Opción A: Redirigir a index.html como pediste
+                // (Si esta landing YA es index.html, esto recargará la página, ten cuidado con bucles)
+                button.href = "index.html?source=ad_confirmed"; 
+                
+                // Opción B (Recomendada): Redirigir a una página de "Gracias" o WhatsApp
+                // button.href = "https://wa.me/573000000000?text=Hola, vengo del anuncio...";
+            } else {
+                console.log("Tráfico orgánico.");
+                // Se mantiene el href original (#contacto)
+            }
+        });
+    </script>
+</body>
+</html>
